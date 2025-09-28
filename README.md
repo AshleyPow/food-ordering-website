@@ -67,12 +67,12 @@ This repository is aimed to help people to contribute in open source and learn G
 - **Database**: MongoDB (for storing user data, orders, etc.)~~~~ need to be implemented
 - **Responsive Design**: Ensuring compatibility across various devices and screen sizes.
 
-
 # 🍽️ Food Ordering Website: Run Locally & Contribute
 
 ## 📥 Clone the Repository
 
 1. **Open Terminal or Command Prompt**:
+
    - **Windows**: Open Command Prompt (search `cmd`).
    - **macOS**: Open Terminal (Cmd + Space, type `Terminal`).
    - **Linux**: Open Terminal (Ctrl + Alt + T).
@@ -110,10 +110,12 @@ This repository is aimed to help people to contribute in open source and learn G
 ### Option B: Open Manually
 
 1. **File Explorer (Windows) or Finder (macOS)**:
+
    - **Windows**: Press Win + E.
    - **macOS**: Click Finder in the Dock.
 
 2. **Navigate to `FoodOrderingWebsite` Directory**:
+
    - Browse to the cloned repository location.
    - Open the `FoodOrderingWebsite` directory.
 
@@ -126,7 +128,8 @@ This repository is aimed to help people to contribute in open source and learn G
 ### Create an Issue
 
 1. **Navigate to the GitHub Repository**:
-   - Go to [FoodOrderingWebsite Repository](https://github.com/khushi-joshi-05/Food-ordering-website.git ) .
+
+   - Go to [FoodOrderingWebsite Repository](https://github.com/khushi-joshi-05/Food-ordering-website.git) .
 
 2. **Open the Issues Tab**:
    - Click on `Issues`.
@@ -136,23 +139,28 @@ This repository is aimed to help people to contribute in open source and learn G
 ### Fork, Commit, and Push Changes
 
 1. **Fork the Repository**:
+
    - Click on `Fork` at the top right of the repository page.
 
 2. **Clone Your Fork**:
+
    ```bash
    git clone https://github.com/YOUR_USERNAME/Food-ordering-website.git
    ```
 
 3. **Create a New Branch**:
+
    ```bash
    cd FoodOrderingWebsite
    git checkout -b your-branch-name
    ```
 
 4. **Make Changes**:
+
    - Edit files as needed.
 
 5. **Add and Commit Changes**:
+
    ```bash
    git add .
    git commit -m "Your commit message"
@@ -166,13 +174,16 @@ This repository is aimed to help people to contribute in open source and learn G
 ### Create a Pull Request
 
 1. **Navigate to Your Fork on GitHub**:
+
    - Go to your forked repository.
 
 2. **Open the Pull Requests Tab**:
+
    - Click on `Pull requests`.
    - Click on `New pull request`.
 
 3. **Compare Changes**:
+
    - Select the base repository and branch.
    - Select your fork and branch.
 
@@ -192,58 +203,3 @@ Happy coding! Feel free to contribute and help us improve the Food Ordering Webs
 By following these steps, you should be able to run the Food Ordering Website locally and view it in your web browser. Enjoy exploring the project! 🍔🍕🌮
 
 <hr>
-
-<!-- Open Source Programs -->
-  <div>
-    <h2><img src="https://github.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/blob/master/Emojis/Hand%20gestures/Flexed%20Biceps.png?raw=true" width="35" height="35" > Open Source Programs</h2>
-  </div>
-
-  <table border="1" cellpadding="10">
-        <tr>
-            <td rowspan="2">
-                <img src="https://github.com/Meetjain1/wanderlust/assets/133582566/21b2bc42-bdd5-487a-a083-1b262c2f6d9b" alt="GSSOC Logo" width="100" height="55">
-            </td>
-            <td>
-                <strong>GSSOC 2024</strong>
-            </td>
-        </tr>
-        <tr>
-            <td>
-                This project is part of GirlScript Summer of Code. We welcome contributions from the community.
-            </td>
-        </tr>
-    </table>
-
-<hr>
-
-<!-- Code of conduct -->
-<div>
-<h2><img src = "https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Handshake.png" width="35" height="35"> Code of Conduct</h2>
-</div>
-
-Please note that this project is released with a [Contributor Code of Conduct](./CODE_OF_CONDUCT.md). By participating in this project you agree to abide by its terms.
-
-<hr>
-
-<!-- License -->
-<div>
-<h2><img src = "https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Page%20with%20Curl.png" width="35" height="35"> License</h2>
-</div>
-
-This project is licensed under the [MIT License](./LICENSE).
-
-<hr>
- <!-- Cotributors -->
-<div>
-  <h2><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Red%20Heart.png" width="35" height="35"> Contributors</h2>
-</div>
-
-Thank you for contributing to our repository.😃
-
-<a href="https://github.com/SaiyamTuteja/Faculty_Evaluation_System/graphs/contributors">
-  <img src="https://contributors-img.web.app/image?repo=khushi-joshi-05/Food-ordering-website" alt="Contributors" width="99%"/>
-</a>
-
-<br>
-
-Show some ❤️ by starring this awesome repository!
